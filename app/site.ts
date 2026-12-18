@@ -4,7 +4,7 @@ export const competition2027 = {
   venue: "Western University",
   building: "Amit Chakma Engineering Building",
   teamCapacity: 5,
-  registrationDeadline: "December 20, 2026",
+  registrationDeadline: "January 7, 2027",
   maxBuildBudget: "$1,500 CAD",
   hours: "9:00 AM to 5:00 PM ET",
   hoursNote: "Subject to change",
